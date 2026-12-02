@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: fantasy-dash-racing-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
